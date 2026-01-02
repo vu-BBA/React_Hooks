@@ -1,0 +1,24 @@
+{
+  "topics": [
+    {
+      "topicName": "MODEL (Brain of AI Agent)",
+      "details": "The AI brain that understands prompts and generates responses.",
+      "example": "Summarize emails, answer questions, make decisions"
+    },
+    {
+      "topicName": "MEMORY (Remember things)",
+      "details": "Stores previous context so AI remembers past interactions.",
+      "example": "Remembers user name and last conversation"
+    },
+    {
+      "topicName": "TOOLS (Hands of AI Agent)",
+      "details": "Actions AI can perform using n8n nodes.",
+      "example": "Send email, update Google Sheet, call API"
+    },
+    {
+      "topicName": "Workflow",
+      "details": "Logical steps that connect triggers, AI, and tools.",
+      "example": "Webhook → AI → Database → Email"
+    }
+  ]
+}
