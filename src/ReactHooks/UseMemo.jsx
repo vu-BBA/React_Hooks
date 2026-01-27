@@ -12,7 +12,7 @@ export function USeMemo(){
     <>
     <h1>useMemo</h1>
     <p>useMemo is a React Hook that memoizes a value.
-     It computes a value and remembers it until the dependencies change.</p>
+     It computes a value and  it until the dependencies change.</p>
      <p>Example...</p>
     <h1>Count: {count}</h1>
       <h2>Square: {square}</h2>

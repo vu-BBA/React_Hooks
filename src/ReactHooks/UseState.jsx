@@ -12,7 +12,7 @@ return(
   <p>
     Example...
   </p>
-  <h2>{count}</h2>
+  <h2 >{count}</h2>
   <button onClick={() =>setCount(count+1)}>increment</button>
   </>
 );
